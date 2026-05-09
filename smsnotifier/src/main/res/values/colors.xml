@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="black_overlay">#66000000</color>
+    <color name="button_main">#2196F3</color>
+
+</resources>

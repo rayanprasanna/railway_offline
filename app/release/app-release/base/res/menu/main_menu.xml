@@ -1,0 +1,40 @@
+
+ñ
+;
+android*http://schemas.android.com/apk/res/android4
+4
+app'http://schemas.android.com/apk/res-auto4menu*œ
+“item"O
+'http://schemas.android.com/apk/res-autoshowAsActionalways"(Ô‡ø2:8"k
+*http://schemas.android.com/apk/res/androidtitle@string/app_name"(áƒ„2
+€Äøstring/app_name0"l
+*http://schemas.android.com/apk/res/androidicon@drawable/ic_user"(‚€„2
+÷ ødrawable/ic_user0"_
+*http://schemas.android.com/apk/res/androidid@+id/profile"(Ğ„2
+Äƒ¤ø
+id/profile0,* 
+—item"O
+'http://schemas.android.com/apk/res-autoshowAsActionalways"(Ô‡ø2:8"k
+*http://schemas.android.com/apk/res/androidtitle@string/app_name"(áƒ„2
+€Äøstring/app_name0"n
+*http://schemas.android.com/apk/res/androidicon@drawable/ic_alert"(‚€„2
+Ç ødrawable/ic_alert0"a
+*http://schemas.android.com/apk/res/androidid@+id/alertreg"(Ğ„2
+Ú€¤øid/alertreg0**–
+item"O
+'http://schemas.android.com/apk/res-autoshowAsActionalways"(Ô‡ø2:8"k
+*http://schemas.android.com/apk/res/androidtitle@string/app_name"(áƒ„2
+€Äøstring/app_name0"l
+*http://schemas.android.com/apk/res/androidicon@drawable/ic_rate"(‚€„2
+é ødrawable/ic_rate0"Y
+*http://schemas.android.com/apk/res/androidid	@+id/rate"(Ğ„2
+Ëƒ¤øid/rate0,*š
+‘item"O
+'http://schemas.android.com/apk/res-autoshowAsActionalways"%(Ô‡ø2:8"k
+*http://schemas.android.com/apk/res/androidtitle@string/app_name"%(áƒ„2
+€Äøstring/app_name0"n
+*http://schemas.android.com/apk/res/androidicon@drawable/ic_power"%(‚€„2
+æ ødrawable/ic_power0"[
+*http://schemas.android.com/apk/res/androidid
+@+id/power"%(Ğ„2
+Áƒ¤øid/power0%,4

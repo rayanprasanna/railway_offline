@@ -1,0 +1,735 @@
+<resources>
+    <string name="app_name">Train time table app</string>
+    <string name="menu_posts">Posts</string>
+    <string name="menu_alert">Alerts</string>
+    <string name="menu_fan">Fan Club</string>
+    <string name="from">සිට:</string>
+    <string name="to">දක්වා:</string>
+    <string name="date">දිනය:</string>
+    <string name="type">දුම්රිය වර්ගය:</string>
+    <string name="facebook_app_id">515370852965593</string>
+    <string name="fb_login_protocol_scheme">fb515370852965593</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string-array name="item1">
+        <item>Abanpola</item>
+        <item>Ahangama</item>
+        <item>Ahungalle</item>
+        <item>Akbopura</item>
+        <item>Akurala</item>
+        <item>Alawatupitiya</item>
+        <item>Alawwa</item>
+        <item>Aluthgama</item>
+        <item>Ambalangoda</item>
+        <item>Ambewela</item>
+        <item>Ambeypussa</item>
+        <item>Anawilundawa</item>
+        <item>Andadola</item>
+        <item>Angampitiya</item>
+        <item>Angulana</item>
+        <item>Anuradhapura Town</item>
+        <item>Anuradhapura</item>
+        <item>Arachchikattuwa</item>
+        <item>Aselapura</item>
+        <item>Aukana</item>
+        <item>Avissawella</item>
+        <item>Badulla</item>
+        <item>Balana</item>
+        <item>Balapitiya</item>
+        <item>Bambalapitiya</item>
+        <item>Bambaranda</item>
+        <item>Bandarawela</item>
+        <item>Bangadeniya</item>
+        <item>Baseline Road</item>
+        <item>Battaluoya</item>
+        <item>Batticaloa</item>
+        <item>Batuwatte</item>
+        <item>Beliaththa</item>
+        <item>Bemmulla</item>
+        <item>Bentota</item>
+        <item>Beruwala</item>
+        <item>Bolawatte</item>
+        <item>Boossa</item>
+        <item>Borelessa</item>
+        <item>Botale</item>
+        <item>Bulugahagoda</item>
+        <item>Buthgamuwa</item>
+        <item>Chavakachcheri</item>
+        <item>Cheddikulam</item>
+        <item>Chilaw</item>
+        <item>China Bey</item>
+        <item>Chunnakam</item>
+        <item>Colombo Fort</item>
+        <item>Cotta Road</item>
+        <item>Daraluwa</item>
+        <item>Dehiwala</item>
+        <item>Dematagoda</item>
+        <item>Demodara</item>
+        <item>Dewapuram</item>
+        <item>Diyatalawa</item>
+        <item>Dodanduwa</item>
+        <item>Egoda Uyana</item>
+        <item>Eliphant Pass</item>
+        <item>Ella</item>
+        <item>Eluthumattuval</item>
+        <item>Enderamulla</item>
+        <item>Erattaperiyakulam</item>
+        <item>Eravur</item>
+        <item>Erukkalam Pendu</item>
+        <item>Free Trade Zone</item>
+        <item>Galaboda</item>
+        <item>Galgamuwa</item>
+        <item>Galle</item>
+        <item>Gallella</item>
+        <item>Galoya Junction</item>
+        <item>Gammana</item>
+        <item>Gampaha</item>
+        <item>Gampola</item>
+        <item>Ganegoda</item>
+        <item>Ganemulla</item>
+        <item>Ganewatte</item>
+        <item>Gangoda</item>
+        <item>Gelioya</item>
+        <item>Ginthota</item>
+        <item>Girambe</item>
+        <item>Godagama</item>
+        <item>Great Western</item>
+        <item>Habaraduwa</item>
+        <item>Habarana</item>
+        <item>Haliela</item>
+        <item>Haputale</item>
+        <item>Hatamuna</item>
+        <item>Hataras Kotuwa</item>
+        <item>Hatton</item>
+        <item>Heel Oya</item>
+        <item>Heendeniya</item>
+        <item>Hettimulla</item>
+        <item>Hikkaduwa</item>
+        <item>Hingurakgoda</item>
+        <item>Hiriyala</item>
+        <item>Homagama  Hospital</item>
+        <item>Homagama </item>
+        <item>Horape</item>
+        <item>Horiwiala</item>
+        <item>Hunupitiya</item>
+        <item>Idalgasinna</item>
+        <item>Ihalagama</item>
+        <item>Ihalakotte</item>
+        <item>Ihalawatawala</item>
+        <item>Induruwa</item>
+        <item>Inguruoya</item>
+        <item>Inuvil</item>
+        <item>Ja-ela</item>
+        <item>Jaffna</item>
+        <item>Jayanthipura</item>
+        <item>Kadadasi Nagar</item>
+        <item>Kadigamuwa</item>
+        <item>Kadugannawa</item>
+        <item>Kadugoda</item>
+        <item>Kahawa</item>
+        <item>Kakanadura</item>
+        <item>Kakkapalliya</item>
+        <item>Kalawewa</item>
+        <item>Kalkudah</item>
+        <item>Kalutara North</item>
+        <item>Kalutara South</item>
+        <item>Kamburugamuwa</item>
+        <item>Kandana</item>
+        <item>Kandegoda</item>
+        <item>Kandy</item>
+        <item>Kankesanthurai</item>
+        <item>Kantale</item>
+        <item>Kapuwatte</item>
+        <item>Kathaluwa</item>
+        <item>Kattuwa</item>
+        <item>Katugastota</item>
+        <item>Katugoda</item>
+        <item>Katukurunda</item>
+        <item>Katunayaka Airport</item>
+        <item>Katunayake</item>
+        <item>Keenawala</item>
+        <item>Kekirawa</item>
+        <item>Kelaniya</item>
+        <item>Kilinochchi</item>
+        <item>Kinigama</item>
+        <item>Kirulapana</item>
+        <item>Kital Ella</item>
+        <item>Kochchikade</item>
+        <item>Kodikamam</item>
+        <item>Koggala</item>
+        <item>Kokuvil</item>
+        <item>Kollupitiya</item>
+        <item>Kompannavediya</item>
+        <item>Kondavil</item>
+        <item>Konwewa</item>
+        <item>Korawella</item>
+        <item>Kosgama</item>
+        <item>Kosgoda</item>
+        <item>Koshinna</item>
+        <item>Kotagala</item>
+        <item>Kottawa</item>
+        <item>Kuda Wawa</item>
+        <item>Kudahakapola</item>
+        <item>Kumarakanda</item>
+        <item>Kumbalgama</item>
+        <item>Kurana</item>
+        <item>Kurunegala</item>
+        <item>Laksauyana</item>
+        <item>Liyanagemulla</item>
+        <item>Lunawa</item>
+        <item>Lunuwila</item>
+        <item>Madampagam</item>
+        <item>Madampe</item>
+        <item>Madhu Road</item>
+        <item>Madurankuliya</item>
+        <item>Magalegoda</item>
+        <item>Maggona</item>
+        <item>Maha Induruwa</item>
+        <item>Mahaiyawa</item>
+        <item>Maharagama</item>
+        <item>Maho</item>
+        <item>Makumbura</item>
+        <item>Mallakam</item>
+        <item>Manampitiya</item>
+        <item>Mangalaeliya</item>
+        <item>Mankulam</item>
+        <item>Mannar</item>
+        <item>Maradana</item>
+        <item>Matale</item>
+        <item>Matara</item>
+        <item>Mavilmada</item>
+        <item>Mavittapuram</item>
+        <item>Medagama</item>
+        <item>Medawachchiya</item>
+        <item>Meegoda</item>
+        <item>Midigama</item>
+        <item>Mihintale Junction</item>
+        <item>Mihintale</item>
+        <item>Minneriya</item>
+        <item>Mirigama</item>
+        <item>Mirissa</item>
+        <item>Mirusuvil</item>
+        <item>Mollipatana</item>
+        <item>Moragollagama</item>
+        <item>Morakele</item>
+        <item>Moratuwa</item>
+        <item>Mount Lavinia</item>
+        <item>Mundal</item>
+        <item>MuriKandy</item>
+        <item>Murunkan</item>
+        <item>Muththettugala</item>
+        <item>Nagollagama</item>
+        <item>Nailiya</item>
+        <item>Nanuoya</item>
+        <item>Narahenpita</item>
+        <item>Nattandiya</item>
+        <item>Navatkuli</item>
+        <item>Nawalapitiya</item>
+        <item>Nawinna</item>
+        <item>Negama</item>
+        <item>Negombo</item>
+        <item>Nelumpokuna</item>
+        <item>Neriyakulam</item>
+        <item>Nooranagar</item>
+        <item>Nugegoda</item>
+        <item>Ohiya</item>
+        <item>Omanthai</item>
+        <item>Padukka</item>
+        <item>Palavi</item>
+        <item>Pallai</item>
+        <item>Pallewala</item>
+        <item>Palugaswewa</item>
+        <item>Panadura</item>
+        <item>Panagoda</item>
+        <item>Panaleeya</item>
+        <item>Pangiriwatta</item>
+        <item>Pannipitiya</item>
+        <item>Parakumpura</item>
+        <item>Paranthan</item>
+        <item>Parasangahawewa</item>
+        <item>Patagamgoda</item>
+        <item>Pathanpha</item>
+        <item>Pattipola</item>
+        <item>Payagala North</item>
+        <item>Payagala south</item>
+        <item>Peradeniya</item>
+        <item>Peralanda</item>
+        <item>Pesalai</item>
+        <item>Piladuwa</item>
+        <item>Pilimatalawa</item>
+        <item>Pinnawala</item>
+        <item>Pinwatte</item>
+        <item>Piyadigama</item>
+        <item>Piyagama</item>
+        <item>Polgahawela</item>
+        <item>Polonnaruwa</item>
+        <item>Polwathumodara</item>
+        <item>Poonewa</item>
+        <item>Potuhera</item>
+        <item>Pulachchikulam</item>
+        <item>Puliyankulam</item>
+        <item>Punani</item>
+        <item>Punkankulam</item>
+        <item>Puttalam</item>
+        <item>Puwakpitiya</item>
+        <item>Radella</item>
+        <item>Ragama</item>
+        <item>Rambukkana</item>
+        <item>Ranamuggamuwa</item>
+        <item>Randenigama</item>
+        <item>Rathgama</item>
+        <item>Ratmalana</item>
+        <item>Richmond Hill</item>
+        <item>Rosella</item>
+        <item>Saliyapura</item>
+        <item>Sankathanai</item>
+        <item>Sarasaviuyana</item>
+        <item>Sawarana</item>
+        <item>Secretartat Halt</item>
+        <item>Seeduwa</item>
+        <item>Seenigama</item>
+        <item>Senarathgama</item>
+        <item>Sevanapitiya</item>
+        <item>Siyalangamuwa</item>
+        <item>Srawasthipura</item>
+        <item>Talaimannar Pier</item>
+        <item>Talaimannar</item>
+        <item>Talawa</item>
+        <item>Talawakele</item>
+        <item>Talawattegedara</item>
+        <item>Tellipallai</item>
+        <item>Telwatte</item>
+        <item>Tembligala</item>
+        <item>Thachanthoppu</item>
+        <item>Thalpe</item>
+        <item>Thambuttegama</item>
+        <item>Thampalakamam</item>
+        <item>Thandikulam</item>
+        <item>Thilladiya</item>
+        <item>Thiranagama</item>
+        <item>Thiruketheeswaram</item>
+        <item>Thoddaveli</item>
+        <item>Timbiriyagedara</item>
+        <item>Tismalpola</item>
+        <item>Train Halt 01</item>
+        <item>Trincomalee</item>
+        <item>Tudella</item>
+        <item>Tummodara</item>
+        <item>Udatalawinna</item>
+        <item>Udaththawala</item>
+        <item>Udhamulla</item>
+        <item>Uduwara</item>
+        <item>Uggala</item>
+        <item>Ukuwela</item>
+        <item>Ulapane</item>
+        <item>Unawatuna</item>
+        <item>Valachchenei</item>
+        <item>Vandaramullai</item>
+        <item>Vavuniya</item>
+        <item>Veyangoda</item>
+        <item>Viralmurippuwa</item>
+        <item>Wadduwa</item>
+        <item>Waga</item>
+        <item>Waikkala</item>
+        <item>Walahapitiya</item>
+        <item>Walakumbura</item>
+        <item>Walgama</item>
+        <item>Walpola</item>
+        <item>Wanawasala</item>
+        <item>Wandurawa</item>
+        <item>Watagoda</item>
+        <item>Wataraka</item>
+        <item>Watawala</item>
+        <item>Wattegama</item>
+        <item>Weherahena</item>
+        <item>Weligama</item>
+        <item>Welikanda</item>
+        <item>Wellawa</item>
+        <item>Wellawatta</item>
+        <item>Wewurukannala</item>
+        <item>Wijayarajadahana</item>
+        <item>Wilwatte</item>
+        <item>Yagoda</item>
+        <item>Yapahuwa</item>
+        <item>Yatagama</item>
+        <item>Yatawara</item>
+        <item>Yatirawana</item>
+        <item>Yattalgoda</item>
+    </string-array>
+    <string-array name="item4">
+        <item>A Pura New Town</item>
+        <item>Agbopura</item>
+        <item>Ahangama</item>
+        <item>Ahungalla</item>
+        <item>Airport - Katuna</item>
+        <item>Akurala</item>
+        <item>Alawathupitiya</item>
+        <item>Alawwa</item>
+        <item>Aluthgama</item>
+        <item>Aluthoya</item>
+        <item>Ambalangoda</item>
+        <item>Ambanpola</item>
+        <item>Ambepussa</item>
+        <item>Ambewela</item>
+        <item>Anawilundawa</item>
+        <item>Andadola</item>
+        <item>Angampitiya</item>
+        <item>Angulana</item>
+        <item>Anuradhapura</item>
+        <item>Arachchikattuw</item>
+        <item>Araviyanagar</item>
+        <item>Arukwatta</item>
+        <item>Avissawella</item>
+        <item>Awkana</item>
+        <item>Badulla</item>
+        <item>Balana</item>
+        <item>Balapitiya</item>
+        <item>Bambalapitiya</item>
+        <item>Bandarawela</item>
+        <item>Bangadeniya</item>
+        <item>Baselin Road</item>
+        <item>Baththuluoya</item>
+        <item>Baticaloa</item>
+        <item>Batuwatta</item>
+        <item>Beliatta</item>
+        <item>Bemmulla</item>
+        <item>Bentota</item>
+        <item>Beruwala</item>
+        <item>Bmbarenda</item>
+        <item>Bolawatta</item>
+        <item>Boralessa</item>
+        <item>Bothale</item>
+        <item>Bujjomuwa</item>
+        <item>Bulugahagoda</item>
+        <item>Bussa</item>
+        <item>Chawakachcheri</item>
+        <item>Chilaw</item>
+        <item>China Bay</item>
+        <item>Chunnakam</item>
+        <item>Colombo Fort</item>
+        <item>Cotta Road</item>
+        <item>Daraluwa</item>
+        <item>Dehiwala</item>
+        <item>Dematagoda</item>
+        <item>Demodara</item>
+        <item>Dewapuram</item>
+        <item>Diyathalawa</item>
+        <item>Dodanduwa</item>
+        <item>Egoda Uyana</item>
+        <item>Eliphant Pass</item>
+        <item>Ella</item>
+        <item>Eluthumattuwal</item>
+        <item>Enderamulla</item>
+        <item>Eravur</item>
+        <item>Galboda</item>
+        <item>Galgamuwa</item>
+        <item>Galle</item>
+        <item>Gallella</item>
+        <item>Galoya Jnc</item>
+        <item>Gammana</item>
+        <item>Gampaha</item>
+        <item>Gampola</item>
+        <item>Ganegoda</item>
+        <item>Ganemulla</item>
+        <item>Ganewatta</item>
+        <item>Gangoda</item>
+        <item>Gelioya</item>
+        <item>Gintota</item>
+        <item>Girambe</item>
+        <item>Godagama</item>
+        <item>Great Western</item>
+        <item>Habaraduwa</item>
+        <item>Habarana</item>
+        <item>Hali Ela</item>
+        <item>Haputale</item>
+        <item>Hathares Kotuw</item>
+        <item>Hatton</item>
+        <item>Heeloya</item>
+        <item>Heen - Patti</item>
+        <item>Hettimulla</item>
+        <item>Hikkaduwa</item>
+        <item>Hingurakgoda</item>
+        <item>Hiriyala</item>
+        <item>Homagama</item>
+        <item>Horape</item>
+        <item>Horiwila</item>
+        <item>Hospital-Homag</item>
+        <item>Hunupitiya</item>
+        <item>Idalgashinna</item>
+        <item>Ihala Kotte</item>
+        <item>Ihala Watawala</item>
+        <item>Induruwa</item>
+        <item>Industrial Zone</item>
+        <item>Inguruoya</item>
+        <item>Inuvil</item>
+        <item>Irattaperiyakula</item>
+        <item>Irukkulampiddi</item>
+        <item>Ja-Ela</item>
+        <item>Jaffna</item>
+        <item>Jayanthipura</item>
+        <item>Kadadasi Nagar</item>
+        <item>Kadigamuwa</item>
+        <item>Kadugannawa</item>
+        <item>Kadugoda</item>
+        <item>Kahawe</item>
+        <item>Kakkapalliya</item>
+        <item>Kalawewa</item>
+        <item>Kalkuda</item>
+        <item>Kamburugamuw</item>
+        <item>Kandana</item>
+        <item>Kandegoda</item>
+        <item>Kandy</item>
+        <item>Kankasnthurai</item>
+        <item>Kantale</item>
+        <item>Kapuwatta</item>
+        <item>Kathaluwa</item>
+        <item>Kattuwa</item>
+        <item>Katugastota</item>
+        <item>Katugoda</item>
+        <item>Katukurunda</item>
+        <item>Katunayake</item>
+        <item>Katutara North</item>
+        <item>Katutara South</item>
+        <item>Keenawala</item>
+        <item>Kekanadura</item>
+        <item>Kekirawa</item>
+        <item>Kelaniya</item>
+        <item>Kilinochchi</item>
+        <item>Kinigama</item>
+        <item>Kirulapana</item>
+        <item>Kithal Ella</item>
+        <item>Kochchikade</item>
+        <item>Kodikamam</item>
+        <item>Koggala</item>
+        <item>Kokavil</item>
+        <item>Kollupitiya</item>
+        <item>Kompannavidiy</item>
+        <item>Kondavil</item>
+        <item>Konwewa</item>
+        <item>Koralawella</item>
+        <item>Kosgama</item>
+        <item>Kosgoda</item>
+        <item>Koshinna</item>
+        <item>Kotagala</item>
+        <item>Kottawa</item>
+        <item>Kudahakapola</item>
+        <item>Kudawewa</item>
+        <item>Kumarakanda</item>
+        <item>Kumbalgama</item>
+        <item>Kurana</item>
+        <item>Kurunegala</item>
+        <item>Laksha Uyana</item>
+        <item>Liyanagemulla</item>
+        <item>Lunawa</item>
+        <item>Lunuwila</item>
+        <item>Madampagama</item>
+        <item>Madampe</item>
+        <item>Madu Road</item>
+        <item>Madurankuliya</item>
+        <item>Magalegoda</item>
+        <item>Maggona</item>
+        <item>Maha Induruwa</item>
+        <item>Mahaiyawa</item>
+        <item>Maharagama</item>
+        <item>Maho Jnc</item>
+        <item>Makumbura</item>
+        <item>Mallakam</item>
+        <item>Manampitiya</item>
+        <item>Mangalaeliya</item>
+        <item>Mankulam</item>
+        <item>Mannar</item>
+        <item>Manuwangama</item>
+        <item>Maradana</item>
+        <item>Matale</item>
+        <item>Matara</item>
+        <item>Mathottam</item>
+        <item>Mavittapuram</item>
+        <item>Medagama</item>
+        <item>Medawachchiya</item>
+        <item>Medigama</item>
+        <item>Meegammana</item>
+        <item>Megoda</item>
+        <item>Mesalai</item>
+        <item>Mihintale Jnc</item>
+        <item>Mihintale</item>
+        <item>Minneriya</item>
+        <item>Mirigama</item>
+        <item>Mirissa</item>
+        <item>Mirusuwil</item>
+        <item>Mollipothana</item>
+        <item>Moragollagama</item>
+        <item>Morakele</item>
+        <item>Moratuwa</item>
+        <item>Mount Lavinia</item>
+        <item>Mundalama</item>
+        <item>Murukandi</item>
+        <item>Murukkan</item>
+        <item>Muthtettugala</item>
+        <item>Nagollagama</item>
+        <item>Nailiya</item>
+        <item>Nanuoya</item>
+        <item>Narahenpita</item>
+        <item>Naththandiya</item>
+        <item>Navalapitiya</item>
+        <item>Navatkuli</item>
+        <item>Navinna</item>
+        <item>Negama</item>
+        <item>Negambo</item>
+        <item>Nelumpokuna</item>
+        <item>Neriyakulam</item>
+        <item>Noor Nagar</item>
+        <item>Nugegoda</item>
+        <item>Ohiya</item>
+        <item>Omanthei</item>
+        <item>Padukka</item>
+        <item>Palai</item>
+        <item>Palavi</item>
+        <item>Pallethalawinna</item>
+        <item>Pallewela</item>
+        <item>Palugaswewa</item>
+        <item>Panadura</item>
+        <item>Panagoda</item>
+        <item>Panaliya</item>
+        <item>Pannipitiya</item>
+        <item>Paranthan</item>
+        <item>Parasangaswew</item>
+        <item>Pathanpaha</item>
+        <item>Pathegamgoda</item>
+        <item>Pattipola</item>
+        <item>Payagala North</item>
+        <item>Payagala South</item>
+        <item>Pengiriwatta</item>
+        <item>Peradeniya Jnc</item>
+        <item>Perakum Uyana</item>
+        <item>Perakumpura</item>
+        <item>Peralanda</item>
+        <item>Pesalai</item>
+        <item>Piliduwa</item>
+        <item>Pilimathalawa</item>
+        <item>Pinnawala</item>
+        <item>Pinwatta</item>
+        <item>Piyadigama</item>
+        <item>Piyagama</item>
+        <item>Polgahawela</item>
+        <item>Polonnaruwa</item>
+        <item>Polwathumodar</item>
+        <item>Pothuhera</item>
+        <item>Pulichchakulam</item>
+        <item>Puliyankulama</item>
+        <item>Punani</item>
+        <item>Punewa</item>
+        <item>Pungankulam</item>
+        <item>Puttalam</item>
+        <item>Puwakpitiya</item>
+        <item>Radella</item>
+        <item>Ragama</item>
+        <item>Rambukkana</item>
+        <item>Ranamukgama</item>
+        <item>Randenigama</item>
+        <item>Rathgama</item>
+        <item>Ratmalana</item>
+        <item>Richmond Hill</item>
+        <item>Ridithenna</item>
+        <item>Rozella</item>
+        <item>Saliyapura</item>
+        <item>Sankathanai</item>
+        <item>Sarasavi Uyana</item>
+        <item>Sawarana</item>
+        <item>Secretarial</item>
+        <item>Seeduwa</item>
+        <item>Senarathgama</item>
+        <item>Sewanapitiya</item>
+        <item>Shrawasthipura</item>
+        <item>Sinigama</item>
+        <item>Siyambalangam</item>
+        <item>Talaimannar Pie</item>
+        <item>Talawa</item>
+        <item>Talpe</item>
+        <item>Tandikulam</item>
+        <item>Thachchanthop</item>
+        <item>Thalaimannar</item>
+        <item>Thalawakele</item>
+        <item>Thalawattegeda</item>
+        <item>Thambalagamu</item>
+        <item>Thambuttegama</item>
+        <item>Thellipalai</item>
+        <item>Thelwatta</item>
+        <item>Thembiligala</item>
+        <item>Thilladiya</item>
+        <item>Thimbiriyagedar</item>
+        <item>Thiranagama</item>
+        <item>Thirukethiswara</item>
+        <item>Thismalpola</item>
+        <item>Thoddaveli</item>
+        <item>Thudella</item>
+        <item>Thummodara</item>
+        <item>Train Holt 1</item>
+        <item>Tricomalee</item>
+        <item>Udahamulla</item>
+        <item>Udathalawinna</item>
+        <item>Udaththawala</item>
+        <item>Uduwara</item>
+        <item>Uggalla</item>
+        <item>Ukuwela</item>
+        <item>Ulapane</item>
+        <item>Unawatuna</item>
+        <item>Vandaramulle</item>
+        <item>Vavniya</item>
+        <item>Veyangoda</item>
+        <item>Wadduwa</item>
+        <item>Waga</item>
+        <item>Waikkala</item>
+        <item>Walachchena</item>
+        <item>Walahapitiya</item>
+        <item>Walakumbura</item>
+        <item>Walgama</item>
+        <item>Walpola</item>
+        <item>Wanawasala</item>
+        <item>Wandurawa</item>
+        <item>Watagoda</item>
+        <item>Watareka</item>
+        <item>Watawala</item>
+        <item>Wattegama</item>
+        <item>Weddikulam</item>
+        <item>Weherahena</item>
+        <item>Weligama</item>
+        <item>Welikanda</item>
+        <item>Wellawa</item>
+        <item>Wellawatta</item>
+        <item>Wewurukannal</item>
+        <item>Wijaya Rajadah</item>
+        <item>Wilwatta</item>
+        <item>Yagoda</item>
+        <item>Yatagama</item>
+        <item>Yattalgoda</item>
+    </string-array>
+    <string-array name="item2">
+        <item>Normal Train</item>
+        <item>Intercity Train</item>
+        <item>Night Mail</item>
+    </string-array>
+    <string-array name="item3">
+        <item>Aluthgama</item>
+        <item>Anuradhapura</item>
+        <item>Badulla</item>
+        <item>Batticaloa</item>
+        <item>Beliatta</item>
+        <item>Colombo Fort</item>
+        <item>Ella</item>
+        <item>Galle</item>
+        <item>Kandy</item>
+        <item>Kankasanthurei</item>
+        <item>Kilinochchi</item>
+        <item>Kurunegala</item>
+        <item>Maho</item>
+        <item>Mannar</item>
+        <item>Matara</item>
+        <item>Medawachchiya</item>
+        <item>Nanuoya</item>
+        <item>Polonnaruwa</item>
+        <item>Trincomalee</item>
+    </string-array>
+    <string name="OPEN_ADS_ID">ca-app-pub-1606200483291446/7227552704</string>
+    <string name="banner_ad_id">ca-app-pub-1606200483291446/406332136</string>
+    <string name="native_ad_id">ca-app-pub-1606200483291446/5184831346</string>
+</resources>

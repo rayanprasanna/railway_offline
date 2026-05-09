@@ -1,0 +1,45 @@
+
+ğ
+;
+android*http://schemas.android.com/apk/res/androidBmenu*ª
+¡group"V
+*http://schemas.android.com/apk/res/androidcheckableBehaviorsingle"(àƒ„2:0*Û
+Òitem"h
+*http://schemas.android.com/apk/res/androidtitle.à¶¯à·”à¶¸à·Šà¶»à·’à¶º à¶šà·à¶½à·ƒà¶§à·„à¶±à·Š(áƒ„"„
+*http://schemas.android.com/apk/res/androidicon@drawable/ic_train_foreground"	(‚€„2(
+&õ ødrawable/ic_train_foreground0"Y
+*http://schemas.android.com/apk/res/androidid	@+id/main"	(Ğ„2
+¿‚¤øid/main0	;*Ø
+Ïitem"_
+*http://schemas.android.com/apk/res/androidtitle%à¶¯à·”à¶¸à·Šà¶»à·’à¶º à·ƒà·Šà¶®à·à¶±(áƒ„"„
+*http://schemas.android.com/apk/res/androidicon@drawable/ic_train_foreground"(‚€„2(
+&õ ødrawable/ic_train_foreground0"_
+*http://schemas.android.com/apk/res/androidid@+id/station"(Ğ„2
+„¤ø
+id/station0;*á
+Øitem"h
+*http://schemas.android.com/apk/res/androidtitle.à¶¯à·”à¶¸à·Šà¶»à·’à¶º à¶§à·’à¶šà¶§à·Šà¶´à¶­à·Š(áƒ„"„
+*http://schemas.android.com/apk/res/androidicon@drawable/ic_train_foreground"(‚€„2(
+&õ ødrawable/ic_train_foreground0"_
+*http://schemas.android.com/apk/res/androidid@+id/tickets"(Ğ„2
+Ú„¤ø
+id/tickets0;*õ
+ìitem"z
+*http://schemas.android.com/apk/res/androidtitle@à·€à·™à¶±à·Š à¶šà¶» à¶œà¶­ à·„à·à¶šà·’ à¶§à·’à¶šà¶§à·Šà¶´à¶­à·Š(áƒ„"„
+*http://schemas.android.com/apk/res/androidicon@drawable/ic_train_foreground"(‚€„2(
+&õ ødrawable/ic_train_foreground0"a
+*http://schemas.android.com/apk/res/androidid@+id/ticketsS"(Ğ„2
+Û„¤øid/ticketsS0;*Ú
+Ñitem"e
+*http://schemas.android.com/apk/res/androidtitle+à·ƒà¶¶à·à¶³à·’à¶º à¶¶à·™à¶¯à·à¶œà¶±à·Šà¶±(áƒ„"„
+*http://schemas.android.com/apk/res/androidicon@drawable/ic_share_foreground"(‚€„2(
+&ğ ødrawable/ic_share_foreground0"[
+*http://schemas.android.com/apk/res/androidid
+@+id/share"(Ğ„2
+úƒ¤øid/share0;*Í
+Äitem"\
+*http://schemas.android.com/apk/res/androidtitle"à¶ºà·™à¶¯à·”à¶¸ à¶…à¶œà¶ºà¶±à·Šà¶±(áƒ„"‚
+*http://schemas.android.com/apk/res/androidicon@drawable/ic_star_foreground"(‚€„2'
+%ó ødrawable/ic_star_foreground0"Y
+*http://schemas.android.com/apk/res/androidid	@+id/rate"(Ğ„2
+Ëƒ¤øid/rate0:/B

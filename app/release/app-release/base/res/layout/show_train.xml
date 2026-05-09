@@ -1,0 +1,156 @@
+
+ÅN
+;
+android*http://schemas.android.com/apk/res/android	$
+4
+app'http://schemas.android.com/apk/res-auto	$LinearLayout"~
+*http://schemas.android.com/apk/res/android
+background@drawable/background_01"	(Ô„2"
+ ü€ ødrawable/background_010"_
+*http://schemas.android.com/apk/res/androidlayout_widthfill_parent"	(ô„2:0ÿÿÿÿÿÿÿÿÿ"`
+*http://schemas.android.com/apk/res/androidlayout_heightfill_parent"	(õ„2:0ÿÿÿÿÿÿÿÿÿ"R
+*http://schemas.android.com/apk/res/androidorientationvertical"	(Ä„2:0"…
+*http://schemas.android.com/apk/res/androidid@+id/custom_train_schedule_root"	(Ğ„2)
+'º¤øid/custom_train_schedule_root0*Å
+¼!androidx.appcompat.widget.Toolbar"v
+*http://schemas.android.com/apk/res/android
+background@color/titleRedDark"(Ô„2
+³†˜øcolor/titleRedDark0"a
+'http://schemas.android.com/apk/res-autolayout_scrollFlagsscroll|enterAlways"(Å…ø2:8"K
+*http://schemas.android.com/apk/res/androidpadding10dp"(Õ„2:h"`
+*http://schemas.android.com/apk/res/androidlayout_widthmatch_parent"(ô„2:0ÿÿÿÿÿÿÿÿÿ"}
+*http://schemas.android.com/apk/res/androidlayout_height?attr/actionBarSize"(õ„2"
+ …€øattr/actionBarSize0À€"Q
+'http://schemas.android.com/apk/res-autocontentInsetStart0dp"(Ğ‚ø2:h"†
+'http://schemas.android.com/apk/res-auto
+popupTheme@style/AppTheme.PopupOverlay"(“‡ø2'
+%€Èøstyle/AppTheme.PopupOverlay0"e
+*http://schemas.android.com/apk/res/androidid@+id/search_bar"(Ğ„2
+çƒ¤øid/search_bar0*Ê
+Á	ImageView"T
+*http://schemas.android.com/apk/res/androidlayout_marginEnd10dp"(¶‡„2:h"ˆ
+*http://schemas.android.com/apk/res/android
+background@drawable/ic_home_foreground"(Ô„2'
+%× ødrawable/ic_home_foreground0"P
+*http://schemas.android.com/apk/res/androidlayout_width40dp"(ô„2:hP"Q
+*http://schemas.android.com/apk/res/androidlayout_height40dp"(õ„2:hP"Y
+*http://schemas.android.com/apk/res/androidid	@+id/home"(Ğ„2
+—‚¤øid/home0"S
+*http://schemas.android.com/apk/res/androidlayout_gravityend"(³„2:8…€€@7*ô
+ëLinearLayout"K
+*http://schemas.android.com/apk/res/androidpadding20dp"#(Õ„2:h("`
+*http://schemas.android.com/apk/res/androidlayout_widthmatch_parent"#(ô„2:0ÿÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"#(õ„2:0şÿÿÿÿÿÿÿÿ"R
+*http://schemas.android.com/apk/res/androidorientationvertical"#(Ä„2:0*Ş
+ÕLinearLayout"V
+*http://schemas.android.com/apk/res/androidlayout_marginBottom5dp"((ú„2:h
+"`
+*http://schemas.android.com/apk/res/androidlayout_widthwrap_content"((ô„2:0şÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"((õ„2:0şÿÿÿÿÿÿÿÿ*À
+·TextView"J
+*http://schemas.android.com/apk/res/androidpadding1dp"3(Õ„2:h"`
+*http://schemas.android.com/apk/res/androidlayout_widthwrap_content"3(ô„2:0şÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"3(õ„2:0şÿÿÿÿÿÿÿÿ"L
+*http://schemas.android.com/apk/res/androidtextSize18sp"3(•„2:h‚$"U
+*http://schemas.android.com/apk/res/androidlayout_marginRight5dp"3(ù„2:h
+"m
+*http://schemas.android.com/apk/res/android	textColor@color/titleRed"3(˜„2
+²†˜øcolor/titleRed0"s
+*http://schemas.android.com/apk/res/androidid@+id/status1_0TextView"3(Ğ„2 
+¬„¤øid/status1_0TextView0"C
+*http://schemas.android.com/apk/res/androidtext
+Available:(Ï‚„"L
+*http://schemas.android.com/apk/res/android	textStylebold"3(—„2:83,*ä
+ÛTextView"J
+*http://schemas.android.com/apk/res/androidpadding1dp"=(Õ„2:h"`
+*http://schemas.android.com/apk/res/androidlayout_widthwrap_content"=(ô„2:0şÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightmatch_parent"=(õ„2:0ÿÿÿÿÿÿÿÿÿ"L
+*http://schemas.android.com/apk/res/androidtextSize18sp"=(•„2:h‚$"m
+*http://schemas.android.com/apk/res/android	textColor@color/titleRed"=(˜„2
+²†˜øcolor/titleRed0"s
+*http://schemas.android.com/apk/res/androidid@+id/status1_1TextView"=(Ğ„2 
+­„¤øid/status1_1TextView0">
+*http://schemas.android.com/apk/res/androidtextDaily(Ï‚„"L
+*http://schemas.android.com/apk/res/android	textStylebold"=(—„2:8=,(/*“
+ŠLinearLayout"`
+*http://schemas.android.com/apk/res/androidlayout_widthwrap_content"C(ô„2:0şÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"C(õ„2:0şÿÿÿÿÿÿÿÿ*¾
+µTextView"J
+*http://schemas.android.com/apk/res/androidpadding1dp"N(Õ„2:h"`
+*http://schemas.android.com/apk/res/androidlayout_widthwrap_content"N(ô„2:0şÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"N(õ„2:0şÿÿÿÿÿÿÿÿ"L
+*http://schemas.android.com/apk/res/androidtextSize18sp"N(•„2:h‚$"U
+*http://schemas.android.com/apk/res/androidlayout_marginRight5dp"N(ù„2:h
+"m
+*http://schemas.android.com/apk/res/android	textColor@color/titleRed"N(˜„2
+²†˜øcolor/titleRed0"s
+*http://schemas.android.com/apk/res/androidid@+id/status2_0TextView"N(Ğ„2 
+®„¤øid/status2_0TextView0"A
+*http://schemas.android.com/apk/res/androidtextClasses:(Ï‚„"L
+*http://schemas.android.com/apk/res/android	textStylebold"N(—„2:8N,*ó
+êTextView"J
+*http://schemas.android.com/apk/res/androidpadding1dp"X(Õ„2:h"`
+*http://schemas.android.com/apk/res/androidlayout_widthwrap_content"X(ô„2:0şÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"X(õ„2:0şÿÿÿÿÿÿÿÿ"L
+*http://schemas.android.com/apk/res/androidtextSize18sp"X(•„2:h‚$"m
+*http://schemas.android.com/apk/res/android	textColor@color/titleRed"X(˜„2
+²†˜øcolor/titleRed0"s
+*http://schemas.android.com/apk/res/androidid@+id/status2_1TextView"X(Ğ„2 
+¯„¤øid/status2_1TextView0"M
+*http://schemas.android.com/apk/res/androidtext2nd Class, 3rd Class(Ï‚„"L
+*http://schemas.android.com/apk/res/android	textStylebold"X(—„2:8X,C2# *à
+×TextView"L
+*http://schemas.android.com/apk/res/androidgravitycenter"f(¯„2:8"`
+*http://schemas.android.com/apk/res/androidlayout_widthwrap_content"f(ô„2:0şÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"f(õ„2:0şÿÿÿÿÿÿÿÿ"m
+*http://schemas.android.com/apk/res/android	textColor@color/titleRed"f(˜„2
+²†˜øcolor/titleRed0"T
+*http://schemas.android.com/apk/res/androidlayout_marginTop10dp"f(ø„2:h"Y
+*http://schemas.android.com/apk/res/androidid	@+id/load"f(Ğ„2
+½‚¤øid/load0"C
+*http://schemas.android.com/apk/res/androidtext
+Loading...(Ï‚„"S
+*http://schemas.android.com/apk/res/androidlayout_gravitycenter"f(³„2:8f**®
+¥
+ScrollView"`
+*http://schemas.android.com/apk/res/androidlayout_widthmatch_parent"k(ô„2:0ÿÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"k(õ„2:0şÿÿÿÿÿÿÿÿ"R
+*http://schemas.android.com/apk/res/androidorientationvertical"k(Ä„2:0*ı
+ôLinearLayout"`
+*http://schemas.android.com/apk/res/androidlayout_widthmatch_parent"p(ô„2:0ÿÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"p(õ„2:0şÿÿÿÿÿÿÿÿ"R
+*http://schemas.android.com/apk/res/androidorientationvertical"p(Ä„2:0*·
+®)androidx.recyclerview.widget.RecyclerView"Q
+*http://schemas.android.com/apk/res/androidlayout_margin10dp"v(ö„2:h"`
+*http://schemas.android.com/apk/res/androidlayout_widthmatch_parent"v(ô„2:0ÿÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightmatch_parent"v(õ„2:0ÿÿÿÿÿÿÿÿÿ"i
+*http://schemas.android.com/apk/res/androidid@+id/recyclerview"v(Ğ„2
+Ïƒ¤øid/recyclerview0v7*
+†Ecom.google.android.material.floatingactionbutton.FloatingActionButton"U
+*http://schemas.android.com/apk/res/androidlayout_marginEnd20dp"…(¶‡„2:h("‚
+*http://schemas.android.com/apk/res/androidsrc@drawable/ic_back_foreground"…(™‚„2'
+%Ê ødrawable/ic_back_foreground0"M
+*http://schemas.android.com/apk/res/android	clickabletrue"…(å„2:@"a
+*http://schemas.android.com/apk/res/androidlayout_widthwrap_content"…(ô„2:0şÿÿÿÿÿÿÿÿ"b
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"…(õ„2:0şÿÿÿÿÿÿÿÿ"U
+*http://schemas.android.com/apk/res/androidlayout_marginTop20dp"…(ø„2:h("‰
+'http://schemas.android.com/apk/res-auto"layout_constraintBottom_toBottomOf@id/recyclerview"…(…ø2
+Ïƒ¤øid/recyclerview0€"M
+*http://schemas.android.com/apk/res/android	focusabletrue"…(Ú„2:@"T
+*http://schemas.android.com/apk/res/androidlayout_gravityend"…(³„2:8…€€"X
+*http://schemas.android.com/apk/res/androidlayout_marginBottom30dp"…(ú„2:h<"{
+*http://schemas.android.com/apk/res/androidbackgroundTint@color/titleRedDark"…(ëˆ„2
+³†˜øcolor/titleRedDark0"ƒ
+'http://schemas.android.com/apk/res-autolayout_constraintEnd_toEndOf@id/recyclerview"…(•…ø2
+Ïƒ¤øid/recyclerview0€"f
+*http://schemas.android.com/apk/res/androidid@+id/add_button"…(Ğ„2
+Ñ€¤øid/add_button0…>p,k(*Ï
+ÅLinearLayout"„
+*http://schemas.android.com/apk/res/android
+background@android:color/transparent"‘(Ô„2$
+"€˜android:color/transparent0"M
+*http://schemas.android.com/apk/res/androidgravitycenter"‘(¯„2:8"a
+*http://schemas.android.com/apk/res/androidlayout_widthmatch_parent"‘(ô„2:0ÿÿÿÿÿÿÿÿÿ"R
+*http://schemas.android.com/apk/res/androidlayout_height50dp"‘(õ„2:hd"U
+*http://schemas.android.com/apk/res/androidlayout_marginTop40dp"‘(ø„2:hP"Q
+*http://schemas.android.com/apk/res/androidlayout_weight0"‘(ƒ„2:    ‘"	$

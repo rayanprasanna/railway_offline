@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#012C9F</color>
+    <color name="colorPrimary">#255D83</color>
+    <color name="colorPrimaryDark">#040825</color>
+    <color name="colorAccent">#205477</color>
+    <color name="yellow">#FFEA00</color>
+    <color name="titleRed">#0047AB</color>
+    <color name="titleRedDark">#0818A8</color>
+    <color name="foreground2">#839AC8</color>
+    <color name="colorWhiteTra">#bdf2dfdf</color>
+
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+
+    <style name="AlertDialogCustom" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.AppCompat.Button.Colored</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.AppCompat.Button.Colored</item>
+    </style>
+
+</resources>

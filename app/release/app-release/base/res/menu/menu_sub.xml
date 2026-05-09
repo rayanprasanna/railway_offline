@@ -1,0 +1,14 @@
+
+¸
+;
+android*http://schemas.android.com/apk/res/android9
+4
+app'http://schemas.android.com/apk/res-auto9menu*¼
+³item"O
+'http://schemas.android.com/apk/res-autoshowAsActionalways"	(Ô‡ø2:8">
+*http://schemas.android.com/apk/res/androidtitleHome(áƒ„"l
+*http://schemas.android.com/apk/res/androidicon@drawable/ic_home"	(‚€„2
+Õ ødrawable/ic_home0"Q
+*http://schemas.android.com/apk/res/androidorderInCategory100"	(ßƒ„2:0d"Y
+*http://schemas.android.com/apk/res/androidid	@+id/main"	(Ğ„2
+¿‚¤øid/main0	%9

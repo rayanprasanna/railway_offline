@@ -1,0 +1,15 @@
+com.google.android.ads.nativetemplates.test.nativetemplates-work-runtime-2.1.0-0 C:\Users\user\.gradle\caches\transforms-3\06203057f54783cbbcbe89b26dd56f1b\transformed\work-runtime-2.1.0\res
+com.google.android.ads.nativetemplates.test.nativetemplates-play-services-ads-20.1.0-1 C:\Users\user\.gradle\caches\transforms-3\081a69da37277c81150a16aebbec05d2\transformed\play-services-ads-20.1.0\res
+com.google.android.ads.nativetemplates.test.nativetemplates-play-services-basement-17.6.0-2 C:\Users\user\.gradle\caches\transforms-3\38080e5bc4527476ea22507f5c11f7c3\transformed\play-services-basement-17.6.0\res
+com.google.android.ads.nativetemplates.test.nativetemplates-play-services-ads-lite-20.1.0-3 C:\Users\user\.gradle\caches\transforms-3\64e9bb97f0b08d81cfd0b17420aa3b84\transformed\play-services-ads-lite-20.1.0\res
+com.google.android.ads.nativetemplates.test.nativetemplates-coordinatorlayout-1.0.0-4 C:\Users\user\.gradle\caches\transforms-3\71d8c04cc3fcdb8324e4a7fd114bba58\transformed\coordinatorlayout-1.0.0\res
+com.google.android.ads.nativetemplates.test.nativetemplates-appcompat-1.2.0-5 C:\Users\user\.gradle\caches\transforms-3\99d41f3e8556fca9bd72f9db8999c345\transformed\appcompat-1.2.0\res
+com.google.android.ads.nativetemplates.test.nativetemplates-appcompat-resources-1.2.0-6 C:\Users\user\.gradle\caches\transforms-3\c37827209bc35644ff934da0078d2801\transformed\appcompat-resources-1.2.0\res
+com.google.android.ads.nativetemplates.test.nativetemplates-constraintlayout-2.0.4-7 C:\Users\user\.gradle\caches\transforms-3\e6f40b8004f7b70dcd683bc82d4e5b71\transformed\constraintlayout-2.0.4\res
+com.google.android.ads.nativetemplates.test.nativetemplates-core-1.3.1-8 C:\Users\user\.gradle\caches\transforms-3\ed0d15c2e5cfc5cceba34fdf34d33f15\transformed\core-1.3.1\res
+com.google.android.ads.nativetemplates.test.nativetemplates-browser-1.0.0-9 C:\Users\user\.gradle\caches\transforms-3\f946af7af8e76a17737b42564ff68be8\transformed\browser-1.0.0\res
+com.google.android.ads.nativetemplates.test.nativetemplates-androidTest-10 D:\Railwayofflinefbsdkokay\Railway\railway_applatest\nativetemplates\build\generated\res\resValues\androidTest\debug
+com.google.android.ads.nativetemplates.test.nativetemplates-mergeDebugAndroidTestResources-11 D:\Railwayofflinefbsdkokay\Railway\railway_applatest\nativetemplates\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.google.android.ads.nativetemplates.test.nativetemplates-mergeDebugAndroidTestResources-12 D:\Railwayofflinefbsdkokay\Railway\railway_applatest\nativetemplates\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.google.android.ads.nativetemplates.test.nativetemplates-merged_res-13 D:\Railwayofflinefbsdkokay\Railway\railway_applatest\nativetemplates\build\intermediates\merged_res\debugAndroidTest
+com.google.android.ads.nativetemplates.test.nativetemplates-packaged_res-14 D:\Railwayofflinefbsdkokay\Railway\railway_applatest\nativetemplates\build\intermediates\packaged_res\debug

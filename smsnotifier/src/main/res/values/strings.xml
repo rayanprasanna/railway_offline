@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SMSNotifier</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="enter_the_pin_no">Enter the Pin No.</string>
+    <string name="request_pin">Request Pin</string>
+    <string name="register">Register</string>
+    <string name="enter_the_phone_no">Enter the Phone No.</string>
+    <string name="default_alert_msg">Alert message ...</string>
+    <string name="default_alert_title">Register App</string>
+    <string name="phone_prefix">+94</string>
+
+</resources>

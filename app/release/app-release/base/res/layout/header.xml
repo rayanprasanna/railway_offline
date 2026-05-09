@@ -1,0 +1,20 @@
+
+¶	
+;
+android*http://schemas.android.com/apk/res/android	LinearLayout"p
+*http://schemas.android.com/apk/res/android
+background@drawable/header"	(Ô„2
+Â ødrawable/header0"I
+*http://schemas.android.com/apk/res/androidgravitytop"	(¯„2:80"K
+*http://schemas.android.com/apk/res/androidpadding20dp"	(Õ„2:h("`
+*http://schemas.android.com/apk/res/androidlayout_widthmatch_parent"	(ô„2:0ÿÿÿÿÿÿÿÿÿ"S
+*http://schemas.android.com/apk/res/androidlayout_height200dp"	(õ„2:h"R
+*http://schemas.android.com/apk/res/androidorientationvertical"	(Ä„2:0*Ó
+ÊTextView"`
+*http://schemas.android.com/apk/res/androidlayout_widthwrap_content"(ô„2:0şÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightwrap_content"(õ„2:0şÿÿÿÿÿÿÿÿ"L
+*http://schemas.android.com/apk/res/androidtextSize16sp"(•„2:h‚ "m
+*http://schemas.android.com/apk/res/android	textColor@color/titleRed"(˜„2
+²†˜øcolor/titleRed0"V
+*http://schemas.android.com/apk/res/androidlayout_marginTop138dp"(ø„2:h”"d
+*http://schemas.android.com/apk/res/androidtext+à¶¯à·”à¶¸à·Šà¶»à·’à¶º à¶šà·à¶½à·ƒà¶§à·„à¶±(Ï‚„"	

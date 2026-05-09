@@ -1,0 +1,17 @@
+
+Á
+;
+android*http://schemas.android.com/apk/res/android:
+4
+app'http://schemas.android.com/apk/res-auto:1androidx.constraintlayout.widget.ConstraintLayout"`
+*http://schemas.android.com/apk/res/androidlayout_widthmatch_parent"(ô„2:0ÿÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightmatch_parent"(õ„2:0ÿÿÿÿÿÿÿÿÿ*Ó
+Ê	ImageView"S
+*http://schemas.android.com/apk/res/androidadjustViewBoundstrue"(‚„2:@"i
+*http://schemas.android.com/apk/res/androidsrc@drawable/splash"(™‚„2
+Î‚ ødrawable/splash0"M
+*http://schemas.android.com/apk/res/android	scaleTypefitXY"(‚„2:0"`
+*http://schemas.android.com/apk/res/androidlayout_widthmatch_parent"(ô„2:0ÿÿÿÿÿÿÿÿÿ"a
+*http://schemas.android.com/apk/res/androidlayout_heightmatch_parent"(õ„2:0ÿÿÿÿÿÿÿÿÿ"i
+*http://schemas.android.com/apk/res/androidid@+id/splashscreen"(Ğ„2
+„¤øid/splashscreen0%:

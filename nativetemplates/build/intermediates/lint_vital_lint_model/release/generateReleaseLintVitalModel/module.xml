@@ -1,0 +1,20 @@
+<lint-module
+    format="1"
+    dir="/home/xora-dev-rayan/Dev_Projects/Office_Projects/railway_offline/railway_applatest/nativetemplates"
+    name=":nativetemplates"
+    type="LIBRARY"
+    maven="railway_app:nativetemplates:unspecified"
+    agpVersion="8.5.0"
+    buildFolder="build"
+    resourcePrefix="gnt_"
+    bootClassPath="/home/xora-dev-rayan/Android/Sdk/platforms/android-34/android.jar:/home/xora-dev-rayan/Android/Sdk/build-tools/34.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="1.8"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>
